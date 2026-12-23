@@ -1,7 +1,7 @@
 
 # jisho
 
-Minimal C++17 CLI tool for Linux that reads a PNG image from `stdin`, preprocesses it with Leptonica, runs single-word OCR with Tesseract, looks up definitions via the `wn` CLI, and displays the result in a Rofi popup.
+Minimal C++23 CLI tool for Linux that reads a PNG image from `stdin`, preprocesses it with Leptonica, runs single-word OCR with Tesseract, looks up definitions via the `wn` CLI, and displays the result in a Rofi popup.
 
 ## Pipeline
 
